@@ -86,5 +86,5 @@ staying.html, going.html, finnlappend.html <br>
 finnlappend.html<br>
 <a href="https://pixabay.com/sound-effects/nature-campfire-crackling-fireplace-sound-119594/">fireplace audio (fireend.mp3)</a>
 <br><br><br>
-Project Storyboard screenshot (higher quality in assets)<br>
-(![storyboard for project](/assets/storyboard2.jpg))
+Project Storyboard screenshot (higher quality in files)<br>
+(![storyboard for project](storyboard2.jpg))
