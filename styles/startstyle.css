@@ -1,0 +1,80 @@
+/* applied to index, indexwrong, and errorend */
+/*each stylesheet is relatively similar/the same, but several formatting additions are made and I found it easier to use different stylesheets to distinguish them.*/
+
+
+p {
+      text-shadow: 1px 1px rgb(60, 101, 139);
+    }
+
+button {
+      color:rgb(7, 7, 44);
+      background-color: rgb(110, 110, 146);font-weight: bold;
+    }
+
+button:hover {
+    background-color: rgb(71, 71, 110);
+    color:rgb(124, 121, 145);
+}
+
+h1 {
+    color:aliceblue;
+    background-color:rgb(18, 18, 22);
+    opacity: 0.5;
+
+}
+
+div {
+    padding-bottom: 50px;
+}
+
+.wrong {
+    background-color: rgb(6, 3, 36);
+    color: rgb(86, 96, 151);
+    opacity: 80%;
+}
+
+
+.flick {
+    font-style: italic;
+    opacity: 0.75;
+    font-size: larger;
+
+    animation: flick 3s infinite ease-in-out;
+}
+
+@keyframes flick {
+    1% {opacity: 70%; transform: translate(0px, 15px);}
+    40% {opacity: 20%; transform: translate(0px, -15px);}
+    80% {opacity: 70%; transform:translate(0px, 13px);}
+    90% {opacity: 20%; transform:translate(0px, -13px);}
+    100% {opacity: 70%; transform: translate(0px, 15px);}
+
+}
+/*applied only to the indexwrong page, this causes a button to spasm on the page, grabbing the user's attention*/
+
+.mobile {
+    animation: up 2s infinite ease-in;
+}
+
+@keyframes up {
+    0% {opacity: 80%; transform: translate(13px);}
+    25% {opacity: 20%; transform: translate(-15px, 40px);}
+    50% {opacity: 90%; transform: translate(14px, -65px);}
+    75% {opacity: 20%; transform: translate(-15px, 40px);}
+    90% {opacity: 90%; transform: translate(14px, -75px);}
+    100% {opacity: 70%; transform: translate(13px);}
+}
+
+.mobile1 {
+    animation: up 1s infinite ease-in;
+    animation-delay: 1s;
+}
+
+@keyframes up {
+    0% {opacity: 90%; transform: translate(-15px);}
+    25% {opacity: 60%; transform: translate(-15px, 40px);}
+    50% {opacity: 90%; transform: translate(18px, -25px);}
+    75% {opacity: 50%; transform: translate(-10px, -30px);}
+    90% {opacity: 90%; transform: translate(18px, 50px);}
+    100% {opacity: 70%; transform: translate(15px);}
+}

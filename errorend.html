@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found</title>
+
+<style>
+    html, body {
+        background: #000000 url("assets/error.jpg") repeat-x right top;
+
+        animation: error 3s infinite ease-in-out;
+        animation-delay: 2s;
+    }
+/*animation makes the entire page flash white, adding moving parts even though this page isn't very interactable*/
+     @keyframes error {
+        0% {opacity: 100%;}
+        50% {opacity: 0%;}
+    }
+
+    .centers {
+        text-align: center;
+    }
+
+    p {
+        font-family: 'Courier New', Courier, monospace;
+        color:rgb(131, 10, 10);
+        font-style: italic;
+        font-weight: bolder;
+        border:none;
+        font-size:70px;
+        opacity: 0.8;
+
+    }
+    
+</style>
+
+</head>
+
+<body>
+    <div class="centers">
+
+<p style="padding-top: 15%;">ERROR</p>
+<p style="font-size: 50px;">THE PAGE YOU ARE LOOKING FOR NO LONGER EXISTS.</p>
+
+<!--initially, there was going to be another route to follow here, but due to time constraints, i had to find another solution. this is an actual representation of the page that used to be here and the missing pieces of the narrative.-->
+
+</div>
+</body>
+</html>

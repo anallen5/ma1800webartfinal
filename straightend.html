@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>this isn't the path.</title>
+
+<style>
+    html, body {
+        background-image: url("assets/straightend.jpg");
+        cursor:none;
+    }
+
+
+
+    .centers {
+        text-align: center;
+    }
+
+    button {
+        background-color: rgb(19, 19, 19, 0);
+        font-family: 'Courier New', Courier, monospace;
+        color:rgb(126, 21, 21);
+        font-style: italic;
+        font-weight: bolder;
+        border:none;
+        font-size:45px;
+        opacity: 0.65;
+
+        animation: flicker 2s infinite ease-in-out;
+        animation-delay: 2s;
+
+    }
+
+@keyframes flicker { /*creatively named for the flicker effect.*/
+    0% {opacity: 0;}
+    24% {opacity: 0;}
+    25% {opacity: 0.5;}
+    27% {opacity: 0;}
+    33% {opacity: 0;}
+    34% {opacity: 0.6}
+    39% {opacity: 0.5}
+    40% {opacity: 0}
+    46% {opacity: 0;}
+    48% {opacity: 0.8;}
+    50% {opacity: 0;}
+    89% {opacity: 0;}
+    93% {opacity: 0.4;}
+    100% {opacity: 0.6;}
+}
+
+button:hover {
+    animation-play-state: paused;
+    opacity:0.7;
+    color:cornflowerblue;
+    cursor:none;
+}
+/* The animation pauses when hovered over, but the cursor is hidden on this page to fully immerse the user, while also making it difficult for them to see when they are hovering over the text. If hovered over, the message turns cornflower blue at whatever opacity frame the animation paused on. The format of this text tells the user that this accusation is being made by the character.
+
+It is possible, but also difficult, to achieve this, and there is no benefit. Nothing links this page back to the home page, forcing the user to start over (or backtrack, but this is not intended.) */
+
+</style>
+
+</head>
+
+<body>
+    <div class="centers">
+        <!--the "you" used here emphasizes that the user is the one responsible for this outcome; the character warned against this decision multiple times-->
+<p style="padding-top: 25%"> <button>l o o k s &nbsp;  l i k e &nbsp;  <span style="color:cornflowerblue">y o u</span> &nbsp;  c h o s e &nbsp; w r o n g.</button></p>
+</div>
+</body>
+</html> 
