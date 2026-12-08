@@ -1,6 +1,6 @@
 # ma1800 web art final - <em>The Mountain</em>
 
-<a href="https://anallen5.github.io/ma1800webartfinal/">Link here</a>
+<a href="https://anallen5.github.io/ma1800webartfinal/index.html">Link here</a>
 <br>(GitHub version of this code won't connect to the assets or style files, but it runs perfectly from VSCode.)
 
 
