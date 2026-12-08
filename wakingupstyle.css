@@ -1,7 +1,7 @@
 /* applied to wakingup, nomatter, whatdoing, straight/straighter/straightest away */
 
     .bg {
-     background-image: url("/assets/forest1.jpg");
+     background-image: url("forest1.jpg");
      background-size: cover;
      background-repeat: none;
      height: 100%;
