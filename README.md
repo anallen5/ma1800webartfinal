@@ -1,8 +1,7 @@
 # ma1800 web art final - <em>The Mountain</em>
 
 <a href="https://anallen5.github.io/ma1800webartfinal/index.html">Link here</a>
-<br>(GitHub version of this code won't connect to the assets or style files, but it runs perfectly from VSCode.)
-
+<br>(all issues hopefully resolved)
 
 # Concept & Narrative
 This project experiments with the concept of a "choose-your-own-adventure," giving the user different visuals and a narrative to follow. Unlike most stories of this type, it is told in the third-person, separating the character from the user in an attempt to make them feel like they are guiding the character, rather than acting as the character. This also contributes to a slightly meta narrative. 
